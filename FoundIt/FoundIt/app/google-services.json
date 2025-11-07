@@ -1,0 +1,113 @@
+{
+  "project_info": {
+    "project_number": "123555174223",
+    "project_id": "studio-639054309-405b1",
+    "storage_bucket": "studio-639054309-405b1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:123555174223:android:784fb7ef7885b38b77173a",
+        "android_client_info": {
+          "package_name": "com.example.findit"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "123555174223-5jq7cbjid0gev962q71cpo0m2hm3qlk6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCAEPZ0N8HiHyS3DWVGj3d0EKitIwz5u5Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "123555174223-5jq7cbjid0gev962q71cpo0m2hm3qlk6.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:123555174223:android:e29622f759e98acd77173a",
+        "android_client_info": {
+          "package_name": "com.example.foundit"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "123555174223-tvdl32lot2f8b7sv3jee6loae2cgqcvk.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.foundit",
+            "certificate_hash": "0a501a26864f66177db7310f677b182dc55055ca"
+          }
+        },
+        {
+          "client_id": "123555174223-5jq7cbjid0gev962q71cpo0m2hm3qlk6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCAEPZ0N8HiHyS3DWVGj3d0EKitIwz5u5Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "123555174223-5jq7cbjid0gev962q71cpo0m2hm3qlk6.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:123555174223:android:66ea6732c4d0364b77173a",
+        "android_client_info": {
+          "package_name": "com.example.lostandfound"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "123555174223-f4tc1u9v88j2a46u385qpt057n4omd8b.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.lostandfound",
+            "certificate_hash": "0a501a26864f66177db7310f677b182dc55055ca"
+          }
+        },
+        {
+          "client_id": "123555174223-5jq7cbjid0gev962q71cpo0m2hm3qlk6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCAEPZ0N8HiHyS3DWVGj3d0EKitIwz5u5Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "123555174223-5jq7cbjid0gev962q71cpo0m2hm3qlk6.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
